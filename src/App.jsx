@@ -1,20 +1,18 @@
-import "./App.css";
 import axios from "axios";
 import { useState, useEffect } from "react";
 import Card from "./components/Card";
 
 function App() {
-  let backendUrl = "https://restcountries.com/v3.1/alpha/hu";
+  const backendUrl = "https://restcountries.com/v3.1/alpha/hu";
   const [country, setCountry] = useState([]);
 
   useEffect(() => {
     async function fetchCountry() {
       try {
-        let results = await axios.get(backendUrl);
+        const results = await axios.get(backendUrl);
         setCountry(results.data);
-        console.log(results.data);
       } catch (error) {
-        console.error("Error fetching users:", error);
+        console.error("Error fetching country:", error);
       }
     }
     fetchCountry();

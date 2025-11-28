@@ -1,16 +1,94 @@
-# React + Vite
+# 4 Countries
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React application that displays detailed country information using the REST Countries API. The app fetches and displays data about countries including their flag, capital, region, population, borders, and currency.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🌍 Fetch country data from REST Countries API
+- 🏳️ Display country flags
+- 📊 Show detailed information (capital, region, population)
+- 💱 Display currency information with symbols
+- 🗺️ Show bordering countries
+- ⚛️ Built with React 19 and Vite
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** 19.2.0 - UI library
+- **Vite** 7.2.4 - Build tool and dev server
+- **Axios** 1.13.2 - HTTP client for API requests
+- **ESLint** - Code linting
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+```bash
+git clone https://github.com/ItsMeHaxMaster/4_Countries.git
+cd 4_Countries
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
+
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to the local development URL (typically `http://localhost:5173`)
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Project Structure
+
+```
+4_Countries/
+├── src/
+│   ├── components/
+│   │   ├── Card.jsx        # Country card component
+│   │   └── Card.css        # Card styling
+│   ├── App.jsx             # Main application component
+│   ├── main.jsx            # Application entry point
+│   └── index.css           # Global styles
+├── index.html              # HTML template
+├── package.json            # Dependencies and scripts
+├── vite.config.js          # Vite configuration
+└── eslint.config.js        # ESLint configuration
+```
+
+## API
+
+This project uses the [REST Countries API](https://restcountries.com/) to fetch country data.
+
+Current endpoint: `https://restcountries.com/v3.1/alpha/hu` (Hungary)
+
+## Component Overview
+
+### Card Component
+
+Displays individual country information including:
+
+- Country flag (SVG)
+- Country name
+- Capital city
+- Region
+- Population (formatted with locale)
+- Bordering countries
+- Currency with symbol
+
+## License
+
+This project is private and not licensed for public use.
+
+## Author
+
+ItsMeHaxMaster
