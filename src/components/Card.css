@@ -1,0 +1,26 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #494949;
+  transition: box-shadow 0.3s ease;
+  max-width: 500px;
+  margin: auto;
+}
+
+.card div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: right;
+}
+
+.card:hover {
+  box-shadow: 0 4px 8px white;
+}
+
+.card img {
+  width: 320px;
+  height: 160px;
+}
